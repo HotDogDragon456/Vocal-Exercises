@@ -2,9 +2,11 @@
 
 ## Overview
 
-Have you ever wanted to train your voice for any reason such as: singing, vocal feminization, or you just want a more pronounced/defined voice? Well check out this modular, randomized voice trainer! This state-of-the-art program will randomize a list of exercises pulled from an input file and output them to your device's console window! Don't like the exercise? Skip it! Have you not done any vocal exercises in a while and need a warm-up? This program comes with an optional, non-randomized warm-up routine. Don't want to keep track of your pitch on your phone? This window will** do it for you! This program will even give you random words of encouragement at the end of every lesson!
+Have you ever wanted to train your voice for any reason such as: singing, vocal feminization, or you just want a more pronounced/defined voice? 
 
-**Maybe. If I have time...
+Well check out this modular, randomized voice trainer! This state-of-the-art program will randomize a list of exercises pulled from an input file and output them to your device's console window! 
+
+Don't like the exercise? Skip it! Have you not done any vocal exercises in a while and need a warm-up? This program comes with an optional, non-randomized warm-up routine. Don't want to keep track of your pitch on your phone? This window will (Maybe. If I have time...) do it for you! This program will even give you random words of encouragement at the end of every lesson!
 
 Also this idea kinda assumes you know what to do for each of these exercises, so I'll do my best to make it as user-friendly as possible. :v
 
