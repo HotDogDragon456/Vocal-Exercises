@@ -12,21 +12,28 @@ def warmup():
 
 def newsarticle():
     #would be cool if u could click on link in console
+    #5 min timer
+    #'press enter to start'
     print("read from a news article \n https://www.goodnewsnetwork.org/")
     return
 
 def wouldurather():
     #same as above
+    #'press enter to start'
     print("read a few wouldurather questions \n https://wouldurather.io/")
+    # slepe timer for 7 min
     return
 
 def singing():
-    #maybe picks from a seperate file with a list of songs?
+    #maybe picks from a seperate file with a list of songs? IF I HAVE TIME OML
+    #'press enter to start'
     print("singing!")
     return
 
 def goodvibes():
+    with open ("positivity", "r") as reader:
     #makes a list of strings from positivity
     #pulls random choice from list
-    print("PoSiTivItY")
+        line = reader.readline()
+        print("PoSiTivItY")
     return
