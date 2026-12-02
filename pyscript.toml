@@ -8,4 +8,4 @@ packages = ["time", "os", "random", "shutil"]
 "./exercises.py" = "./exercises.py"
 "./positivity" = "./positivity"
 "./m_words_warmup" = "./m_words_warmup"
-"./m_varying_intonation" = "./varying_intonation"
+"./varying_intonation" = "./varying_intonation"
