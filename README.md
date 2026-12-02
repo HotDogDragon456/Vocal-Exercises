@@ -12,9 +12,9 @@ Also this idea kinda assumes you know what to do for each of these exercises, so
 
 ## Product Backlog
 
-- [ ] Randomized exercise list (MVP)
-- [ ] List of exercises on a separate file that will be used as inputs on the console window (MVP)
-- [ ] Separate warm-up routine that runs before the randomized exercises (MVP)
-- [ ] Keyboard inputs for 'skip' to run the next exercise (MVP)
+- [x] Randomized exercise list (MVP)
+- [x] List of exercises on a separate file that will be used as inputs on the console window (MVP)
+- [x] Separate warm-up routine that runs before the randomized exercises (MVP)
+- [x] Keyboard inputs for 'skip' to run the next exercise (MVP)
 - [ ] Something that actively tracks your pitch levels in-window
 - [ ] Some sort of GUI (tkinter? something else?)
